@@ -1,6 +1,7 @@
 import AxiosExample from './components/AxiosExample';
 import AxiosPost from './components/AxiosPost';
 import './App.css';
+import AxiosCrud from './components/AxiosCrud';
 
 function App() {
 
@@ -8,8 +9,9 @@ function App() {
     <>
       <h1>Welcome to JS</h1>
 
-      <AxiosExample />
-      <AxiosPost/>
+      {/* <AxiosExample />
+      <AxiosPost/> */}
+      <AxiosCrud/>
     </>
   );
 }
