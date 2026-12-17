@@ -1,8 +1,8 @@
 {
   "users": [
     {
-      "name": "neha marathe",
-      "email": "neha@gmail.com",
+      "name": "neha",
+      "email": "neha2223@gmail.com",
       "id": "2"
     },
     {
@@ -11,12 +11,12 @@
       "id": "3"
     },
     {
-      "id": "4",
-      "name": "Sneha",
-      "email": "sneha@gmail.com"
+      "name": "Sneha kumbhar",
+      "email": "sneha@gmail.com",
+      "id": "4"
     },
     {
-      "name": "sonal",
+      "name": "sonal kumbhar",
       "email": "sonal@gmail.com",
       "id": "2XqrWUDE-18"
     }
