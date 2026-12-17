@@ -2,6 +2,7 @@ import AxiosExample from './components/AxiosExample';
 import AxiosPost from './components/AxiosPost';
 import './App.css';
 import AxiosCrud from './components/AxiosCrud';
+import ToDoLocalStorage from './components/ToDoLocalStorage';
 
 function App() {
 
@@ -11,7 +12,8 @@ function App() {
 
       {/* <AxiosExample />
       <AxiosPost/> */}
-      <AxiosCrud/>
+      {/* <AxiosCrud/> */}
+      <ToDoLocalStorage/>
     </>
   );
 }
