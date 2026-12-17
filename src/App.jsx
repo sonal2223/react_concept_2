@@ -4,6 +4,7 @@ import './App.css';
 import AxiosCrud from './components/AxiosCrud';
 import ToDoLocalStorage from './components/ToDoLocalStorage';
 import SessionDemo from './components/SessionDemo';
+import SessionLoginLogout from './components/SessionLoginLogout';
 
 function App() {
 
@@ -15,7 +16,8 @@ function App() {
       <AxiosPost/> */}
       {/* <AxiosCrud/> */}
       {/* <ToDoLocalStorage/> */}
-      <SessionDemo/>
+      {/* <SessionDemo/> */}
+      <SessionLoginLogout/>
     </>
   );
 }
