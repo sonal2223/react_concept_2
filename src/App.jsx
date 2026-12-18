@@ -5,6 +5,8 @@ import AxiosCrud from './components/AxiosCrud';
 import ToDoLocalStorage from './components/ToDoLocalStorage';
 import SessionDemo from './components/SessionDemo';
 import SessionLoginLogout from './components/SessionLoginLogout';
+import CookieDemo from './components/CookieDemo';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 function App() {
 
@@ -17,7 +19,8 @@ function App() {
       {/* <AxiosCrud/> */}
       {/* <ToDoLocalStorage/> */}
       {/* <SessionDemo/> */}
-      <SessionLoginLogout/>
+      {/* <SessionLoginLogout/> */}
+      <CookieDemo/>
     </>
   );
 }
