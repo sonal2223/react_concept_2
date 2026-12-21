@@ -6,7 +6,7 @@ const CookieDemo = () => {
     const [name, setName] = useState("");
     const [result, setResult] = useState("");
 
-    // CREATE COOKIE
+    // create cookie
     const saveCookie = () => {
         if (!name.trim()) {
             alert("Please enter username");
@@ -19,7 +19,7 @@ const CookieDemo = () => {
         alert("Cookie Saved Successfully");
     };
 
-    // READ COOKIE
+    // read cookie
     const getCookie = () => {
 
         const cookie = document.cookie
@@ -37,7 +37,7 @@ const CookieDemo = () => {
         }
     };
 
-    // UPDATE COOKIE
+    // update cookie
     const updateCookie = () => {
         if (!name.trim()) {
             alert("Please enter new username");
@@ -51,7 +51,7 @@ const CookieDemo = () => {
         setResult("");
     };
 
-    // DELETE COOKIE
+    // delete cookie
     const deleteCookie = () => {
 
         document.cookie =
