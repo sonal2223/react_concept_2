@@ -20,7 +20,7 @@ const ProductList = () => {
                     <h3>{p.name}</h3>
                     <p>Price: ₹{p.price}</p>
 
-                    <button onClick={() => addToCart(p)}>
+                    <button className='btn btn-primary' onClick={() => addToCart(p)}>
                         Add To Cart
                     </button>
                     <hr />
