@@ -13,6 +13,7 @@ import DashboardProps from './components/DashboardProps';
 import CartProvider from './context/CartContext';
 import ProductList from './components/ProductList';
 import Cart from './components/Cart';
+import UseMemoExample from './components/UseMemoExample';
 
 
 function App() {
@@ -37,7 +38,7 @@ const username="sonal";
 
       {/* <DashboardProps username="Sonal"/> */}
       
-      <CartProvider>
+      {/* <CartProvider>
             <div>
                 <h1>Shopping Cart Application</h1>
 
@@ -45,7 +46,9 @@ const username="sonal";
 
                 <Cart />
             </div>
-        </CartProvider>
+        </CartProvider> */}
+
+        <UseMemoExample/>
     </>
   );
 }
