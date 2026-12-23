@@ -14,10 +14,13 @@ import CartProvider from './context/CartContext';
 import ProductList from './components/ProductList';
 import Cart from './components/Cart';
 import UseMemoExample from './components/UseMemoExample';
+import LikeButton from './components/LikeButton';
 
 
 function App() {
 const username="sonal";
+
+
   return (
     <>
       {/* <h1>Welcome to JS</h1> */}
@@ -48,7 +51,10 @@ const username="sonal";
             </div>
         </CartProvider> */}
 
-        <UseMemoExample/>
+        {/* <UseMemoExample/> */}
+        
+        <LikeButton/>
+
     </>
   );
 }
